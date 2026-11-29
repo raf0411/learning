@@ -1,6 +1,31 @@
 # Review
 
-## Current checkpoint — 2026-11-29 (session complete)
+## Current checkpoint — 2026-11-29 evening continuation (session complete)
+
+- **Quizzes:** 1 answered: 1 correct, 0 incorrect, 0 I-don't-know.
+  - Command to compare two nights' reports: `diff`, correct.
+- **Pipeline exit status**
+  - Stage: upgraded from RECOGNIZED. Predicted the trap in new code and measured status unpiped twice without a cue.
+  - Next: observe only. Close the item after one more uncued use on a later date.
+- **`PIPESTATUS`**
+  - Stage: GUIDED (array name not retained).
+  - Next: after spacing, write the line that keeps stage 0's status, with no hint and no placeholder shown.
+- **Pipeline stages as separate processes**
+  - Stage: GUIDED, new (`report_file=` set inside `{ }` was invisible to `tee`).
+  - Next: in a new case (e.g. `cmd | while read …; do count=…; done; echo "$count"`), predict the value after the loop.
+- **`date +FORMAT`**
+  - Stage: built from the man-page example.
+  - Next: produce a different format (e.g. `20261129-1934`) from memory or the man page without the example.
+- **`diff` as proof**
+  - Stage: GUIDED construction.
+  - Next: verify two outputs are identical in a new task without the two-files hint. State what empty output and status 0 mean.
+- **`tee` overwrite vs `-a`:** correct today (predicted and verified). Observe only.
+- **Reasons with predictions:** often a mechanism without the consequence ("tests run sysprobe" rather than "real and test reports get mixed"). Next: ask "so what goes wrong for the user?"
+- **Run before asking:** asked "does this work?" once instead of running a safe command. Next: when it's safe, reply with "run it".
+- **Done:** `tee` recall; absolute vs relative path self-correction; unpiped status measurement (from the afternoon item).
+- **Carried from the afternoon, still due:** `paste -s`; bind vs interface address; variable vs literal in tests; one more `command -v` silencing observation.
+
+## Previous checkpoint — 2026-11-29 (afternoon session complete)
 
 - **Quizzes:** 3 answered: 1 correct, 2 incorrect, 0 I-don't-know.
   - Empty `ss` query: incorrect (expected a "no sockets" line; status 0 was correct).

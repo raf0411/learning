@@ -1,6 +1,21 @@
 # Learner State
 
-## Current checkpoint — 2026-11-29 (session complete)
+## Current checkpoint — 2026-11-29 evening continuation (session complete)
+
+- **Curriculum position:** Phase 12 capstone. The timestamped report file is built (`{ } | tee`, `PIPESTATUS`, `SYSPROBE_REPORT_DIR`). Tests 14/14, status 0. Completion is unchanged at 6/12.
+- **Stages:**
+  - Pipeline exit status: **transfer**. Predicted the `| tee` status-0 trap in new code before running it. Unpiped status measurement uncued twice (the review condition is met).
+  - `PIPESTATUS` syntax: GUIDED. Wrote `$status`, then the placeholder `ARRAYNAME`, then `sections`; the index `0` was right.
+  - Pipeline stages run as separate child processes (a variable set in `{ }` is invisible to `tee`): GUIDED, new.
+  - `tee` recall: retrieved without a cue after 3 weeks. Knows `tee` behaves like `>` by default.
+  - `date +FORMAT`: built from the man-page example. Self-audited `date -I` output against the spec independently.
+  - `diff` for proof: quiz correct; command needed the "two files" hint. Status-0 prediction correct. Still surprised that silence means identical.
+  - Absolute vs relative path: self-corrected `/reports` → `reports`.
+  - Prediction: given whenever asked as one question. Reasons are often a mechanism without the consequence.
+  - Still runs "does this work?" past the tutor instead of trying it once.
+- **Next:** README and troubleshooting case study, then the homelab run. Detail: `sessions/2026-11-29.md` (continuation).
+
+## Previous checkpoint — 2026-11-29 (afternoon session complete)
 
 - **Curriculum position:** Phase 12 capstone. The Network section is complete (Gateway, Address, Listening). Tests 13/13, status 0. Completion is unchanged at 6/12.
 - **Stages:**
