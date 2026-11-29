@@ -1,6 +1,22 @@
 # Learner State
 
-## Current checkpoint — 2026-11-28 continuation (session complete)
+## Current checkpoint — 2026-11-29 (session complete)
+
+- **Curriculum position:** Phase 12 capstone. The Network section is complete (Gateway, Address, Listening). Tests 13/13, status 0. Completion is unchanged at 6/12.
+- **Stages:**
+  - Local docs option recovery: INDEPENDENT (`man ss` → `-H`).
+  - Nested branch placement: the shape was correct on the first plan (one independent observation).
+  - `command -v` silencing: uncued twice in a row.
+  - Empty-output status: first correct status-0 prediction. Still expects a "nothing found" message.
+  - Message semantics: correct without the table; reasons not given.
+  - Bind address vs interface address: misconception "listening = reachable". GUIDED after an `nc` experiment.
+  - Pipeline `$?`: recognized in a quiz, then misapplied immediately (the piped suite run was reused).
+  - Unquoted/un-`$` variable in a test (`-z listening_line`): called it "syntax"; it's a silent logic bug.
+  - Prediction: skipped repeatedly, even as the single step. Self-audit: still weak. Revert proof: given willingly.
+  - `paste -s`: retrieval failure (Googled).
+- **Next:** timestamped report file, starting with the file-only vs terminal+file design question. Detail: `sessions/2026-11-29.md`.
+
+## Previous checkpoint — 2026-11-28 continuation (session complete)
 
 - **Curriculum position:** Phase 12 capstone, Network section, `ss` Listening line (observation only, no code yet). Completion is unchanged at 6/12.
 - **Stages:**

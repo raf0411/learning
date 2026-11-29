@@ -14,7 +14,7 @@ Status key: `[ ]` upcoming, `[>]` current, `[x]` milestone demonstrated.
 ## Your path at a glance
 
 > **You are here → 12 · Portfolio capstone**  
-> Next: continue `sysprobe` on the VM (`~/Documents/sysprobe`), 12/12 tests passing. Network section: Gateway and Address are done; `ss` Listening line next → timestamped report → README and case study → homelab run. Open milestones 6, 8, 9, 10 and 11 close when the matching capstone part is performed independently.
+> Next: continue `sysprobe` on the VM (`~/Documents/sysprobe`), 13/13 tests passing. Network section complete (Gateway, Address, Listening). Timestamped report file next → README and case study → homelab run. Open milestones 6, 8, 9, 10 and 11 close when the matching capstone part is performed independently.
 
 ```mermaid
 %%{init: {"theme": "base", "fontFamily": "Helvetica, Arial, sans-serif", "flowchart": {"curve": "linear", "nodeSpacing": 16, "rankSpacing": 10, "padding": 8, "htmlLabels": true, "wrappingWidth": 420}, "themeVariables": {"fontSize": "13px", "lineColor": "#d4d4d8", "titleColor": "#a1a1aa"}}}%%
@@ -406,6 +406,10 @@ Built the Service section. The service is an optional 2nd argument; `systemctl` 
 ### Network: gateway and address — 2026-11-28
 
 Built the Gateway and Address lines. Each has three outcomes (normal / `unavailable` / `none`), all proven by runs. Tests are 12/12, with case 12 mutation-proven. Remaining: `ss` Listening line, report file, README/case study, homelab run. Completion is unchanged at 6/12.
+
+### Network: listening — 2026-11-29
+
+Built the Listening line (`address:port` list / `unavailable` / `none`), all proven by runs. The Network section is complete. Tests are 13/13, with case 13 mutation-proven. Remaining: report file, README/case study, homelab run. Completion is unchanged at 6/12.
 
 ## Current scope boundary
 

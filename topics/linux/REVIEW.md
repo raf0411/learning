@@ -1,6 +1,33 @@
 # Review
 
-## Current checkpoint — 2026-11-28 continuation (session complete)
+## Current checkpoint — 2026-11-29 (session complete)
+
+- **Quizzes:** 3 answered: 1 correct, 2 incorrect, 0 I-don't-know.
+  - Empty `ss` query: incorrect (expected a "no sockets" line; status 0 was correct).
+  - Ports reachable from another machine: incorrect (chose 22, 53, and 631; only 22).
+  - Why `$?` = 0 after `| tail`: correct.
+- **Bind address vs interface address**
+  - Stage: GUIDED (misconception: listening = reachable).
+  - Next: in a new `ss` output, say which services are exposed and how to verify (`nc` to the outside vs loopback address).
+- **Pipeline exit status**
+  - Stage: RECOGNIZED (quiz correct, then reused the piped command).
+  - Next: measure a script's status without a cue, either unpiped or with `PIPESTATUS`.
+- **Empty output**
+  - Stage: status correct (1st time).
+  - Next: predict both the status *and* the output content of an empty query for a new tool.
+- **Variable vs literal in tests** (`[ -z name ]` vs `[ -z "$name" ]`)
+  - Stage: taught.
+  - Next: spot it in code review, and say "logic bug, not syntax".
+- **`paste -s` joining lines**
+  - Stage: retrieval failure.
+  - Next: join lines without a lookup in a later task.
+- **Nested branch placement:** first-plan correct once. Next: place the report-file logic and state the reason.
+- **`command -v` silencing:** 2 uncued in a row. One more, then close.
+- **Prediction:** still skipped, even as the single step. Keep one prediction per step, and don't proceed until it's given.
+- **Self-audit:** pasted the duplicate `Load:` output without noticing. Next: "read the report as a stranger" before pasting.
+- **Done:** `ss` header option via local docs (INDEPENDENT); revert proof given without resistance.
+
+## Previous checkpoint — 2026-11-28 continuation (session complete)
 
 - **Quizzes:** none. Open answers:
   - `ss` optional: correct, with no cue;
