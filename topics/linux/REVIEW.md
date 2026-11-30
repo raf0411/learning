@@ -1,6 +1,33 @@
 # Review
 
-## Current checkpoint — 2026-11-30 (session complete)
+## Current checkpoint — 2026-11-30 second session (complete)
+
+- **Quizzes (quiz tool):** 0. Open-ended warm-up in chat: 1, partially correct (the belief was named; downstream effects missing).
+- **Worksheet predictions:**
+  - F1 (tests run from `tests/`): predicted 14 PASS; actual 2 PASS / 12 FAIL. Incorrect.
+  - F2 (read-only report dir): status 0 predicted, correct; file and message not predicted.
+- **`tee` failure hidden by `PIPESTATUS[0]`**
+  - Stage: not transferred (F2 explanation "idk").
+  - Next: resume the open question: which stage failed, which stage `PIPESTATUS[0]` reports, and what cron believes vs what is true.
+- **Working directory and relative paths in scripts**
+  - Stage: UNKNOWN in practice (F1 prediction).
+  - Next: explain the 127s, then predict a new case (e.g. running `bin/sysprobe.sh` from `~` — where does `reports/` go?).
+- **Vacuous negative tests** (cases 5 and 11 PASS when the script never ran)
+  - Stage: UNKNOWN ("idk").
+  - Next: hint-led explanation. Then ask why a false PASS is worse than a FAIL, and how to guard it (check the status first).
+- **Static verification of "never does" claims**
+  - Stage: UNKNOWN ("use top/htop").
+  - Next: verify D1 claims by `grep`-ing the script for `sudo`, `rm`, `kill`, `>`.
+- **`SYSPROBE_REPORT_DIR` purpose**
+  - Stage: retrieval failure.
+  - Next: ask who sets it and what goes wrong without it.
+- **Consequence reasoning:** improving. Next: require the downstream step ("…so Z goes unnoticed").
+- **Done/observe:**
+  - exit-status policy recalled;
+  - required vs optional consequence given uncued (one more observation, then close).
+- **Still due from the first session:** `paste -s`; bind vs interface address; `date +FORMAT`; `diff` proof; protect-before-repair scenario; `dpkg --audit` interpretation.
+
+## Previous checkpoint — 2026-11-30 first session (complete)
 
 - **Quizzes:** 1 answered: 1 correct, 0 incorrect, 0 I-don't-know.
   - `… | while read` counter printed after the loop: `0`, correct.

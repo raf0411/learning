@@ -419,6 +419,15 @@ Output now goes to the terminal and to `reports/sysprobe-YYYY-MM-DD_HHMMSS.txt`.
 
 There was no capstone progress. The VM failed its root filesystem check at boot after an interrupted package update. The repair was tutor-led: `fsck`, then `dpkg` configure and reinstall, then the new kernel was verified. The project was re-verified (14/14) and backed up to the Mac (`~/sysprobe-backup.tar.gz`). Boot recovery stays outside this roadmap's scope. Next: README worksheet. Completion is unchanged at 6/12.
 
+### README worksheet — 2026-11-30 (continuation)
+
+The README worksheet (`labs/2026-11-30-readme.md`) is submitted, and review is in progress. Two VM experiments found real limitations:
+
+- tests give false results when run outside the project root;
+- an unwritable report folder still exits 0.
+
+These feed the README limitations section and the case study. Next: finish the review, then assemble `README.md`. Completion is unchanged at 6/12.
+
 ## Current scope boundary
 
 This roadmap intentionally stops at terminal-user confidence. Advanced identity

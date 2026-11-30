@@ -1,6 +1,22 @@
 # Learner State
 
-## Current checkpoint — 2026-11-30 (session complete)
+## Current checkpoint — 2026-11-30 second session (complete)
+
+- **Curriculum position:** Phase 12 capstone, README. The worksheet `labs/2026-11-30-readme.md` is submitted; review is partly done. Completion is unchanged at 6/12.
+- **Stages:**
+  - Exit-status policy (0 = OK, 2 = bad input, 3 = missing required command): INDEPENDENT recall.
+  - Required vs optional cost: user consequence given without a cue (first time after 4 misses). One observation.
+  - Consequence reasoning: names the belief now ("would believe it succeeded"). Still misses downstream effects (no alert, failure hidden).
+  - "`tee` hides failure": did not transfer. The warm-up was answered, but the same mechanism in F2 (`tee` itself failing → exit 0, no report) was "idk".
+  - New gaps:
+    - relative paths depend on the working directory (predicted 14/14 PASS when run from `tests/`);
+    - negative tests pass vacuously when the program never ran;
+    - safety claims are verified by inspecting the script, not by watching it run.
+  - `SYSPROBE_REPORT_DIR` purpose: retrieval failure (the tests set it).
+  - Writing (README C/E): vague; needs a concrete who/situation/question and specific limitations.
+- **Next:** answer the open F2 question, then F1 explanation, then finish and assemble the README. Detail: `sessions/2026-11-30.md` (continuation).
+
+## Previous checkpoint — 2026-11-30 first session (complete)
 
 - **Curriculum position:** Phase 12 capstone. No new project code. The VM boot failure (root fsck errors from an interrupted package update) was repaired. Project verified (14/14, status 0) and backed up to the Mac (`~/sysprobe-backup.tar.gz`, contents checked). `README.md` exists but is empty. Completion is unchanged at 6/12.
 - **Stages:**
