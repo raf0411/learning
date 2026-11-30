@@ -1,6 +1,16 @@
 # Learner State
 
-## Current checkpoint — 2026-11-29 evening continuation (session complete)
+## Current checkpoint — 2026-11-30 (session complete)
+
+- **Curriculum position:** Phase 12 capstone. No new project code. The VM boot failure (root fsck errors from an interrupted package update) was repaired. Project verified (14/14, status 0) and backed up to the Mac (`~/sysprobe-backup.tar.gz`, contents checked). `README.md` exists but is empty. Completion is unchanged at 6/12.
+- **Stages:**
+  - Pipeline stages as separate processes: recognized in a new construct (`… | while read` counter → `0`). Up from GUIDED; not yet observed in the learner's own code.
+  - `PIPESTATUS`: INDEPENDENT recall (`exit "${PIPESTATUS[0]}"`, no cue, one day later). RETAINED not claimed.
+  - Reasons: the mechanism was correct and the user-level consequence was again missing.
+  - Boot/fsck/dpkg repair: guided exposure only (commands tutor-supplied). Reported the evidence accurately. Boot recovery is outside the roadmap scope.
+- **Next:** README worksheet, then the case study, then the homelab run. Detail: `sessions/2026-11-30.md`.
+
+## Previous checkpoint — 2026-11-29 evening continuation (session complete)
 
 - **Curriculum position:** Phase 12 capstone. The timestamped report file is built (`{ } | tee`, `PIPESTATUS`, `SYSPROBE_REPORT_DIR`). Tests 14/14, status 0. Completion is unchanged at 6/12.
 - **Stages:**

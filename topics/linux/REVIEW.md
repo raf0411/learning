@@ -1,6 +1,23 @@
 # Review
 
-## Current checkpoint — 2026-11-29 evening continuation (session complete)
+## Current checkpoint — 2026-11-30 (session complete)
+
+- **Quizzes:** 1 answered: 1 correct, 0 incorrect, 0 I-don't-know.
+  - `… | while read` counter printed after the loop: `0`, correct.
+- **Pipeline stages as separate processes**
+  - Stage: recognized in a new case (quiz).
+  - Next: predict a variable's value after a pipeline in the learner's own code, or fix such a bug, without a cue.
+- **`PIPESTATUS`**
+  - Stage: INDEPENDENT (written from memory one day later).
+  - Next: after a week or more, use it in a new script without a cue to verify RETAINED.
+- **User consequence of a lost exit status:** follow-up unanswered (session interrupted). Next: ask what cron or monitoring wrongly believes when a failed run exits 0.
+- **Protect before repair** (snapshot or backup before `fsck`, verify the target is unmounted): exposure only, tutor-led during an outage.
+  - Next: in a new scenario (e.g. about to run a repair or bulk-delete command), ask what to secure first and how to confirm the target.
+- **dpkg repair** (`--audit` → `--configure -a` → `apt install --reinstall` → `--audit` empty): guided exposure, Phase 8-relevant.
+  - Next: interpret a short `dpkg --audit` listing and choose the repair command.
+- **Still due from 11-29:** `paste -s`; bind vs interface address; `date +FORMAT` without the example; `diff` proof construction; variable vs literal in tests; one more `command -v` silencing observation; one more uncued unpiped status measurement.
+
+## Previous checkpoint — 2026-11-29 evening continuation (session complete)
 
 - **Quizzes:** 1 answered: 1 correct, 0 incorrect, 0 I-don't-know.
   - Command to compare two nights' reports: `diff`, correct.

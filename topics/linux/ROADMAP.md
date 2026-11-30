@@ -415,6 +415,10 @@ Built the Listening line (`address:port` list / `unavailable` / `none`), all pro
 
 Output now goes to the terminal and to `reports/sysprobe-YYYY-MM-DD_HHMMSS.txt`. The exit status is preserved with `PIPESTATUS`, and the report folder can be overridden so tests don't litter `reports/`. Tests are 14/14, with case 14 (report == stdout) mutation-proven. Remaining: README/case study, homelab run. Completion is unchanged at 6/12.
 
+### VM recovery — 2026-11-30
+
+There was no capstone progress. The VM failed its root filesystem check at boot after an interrupted package update. The repair was tutor-led: `fsck`, then `dpkg` configure and reinstall, then the new kernel was verified. The project was re-verified (14/14) and backed up to the Mac (`~/sysprobe-backup.tar.gz`). Boot recovery stays outside this roadmap's scope. Next: README worksheet. Completion is unchanged at 6/12.
+
 ## Current scope boundary
 
 This roadmap intentionally stops at terminal-user confidence. Advanced identity
