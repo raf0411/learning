@@ -1,6 +1,25 @@
 # Learner State
 
-## Current checkpoint — 2026-11-30 second session (complete)
+## Current checkpoint — 2026-12-01 (session complete)
+
+- **Curriculum position:** Phase 12 capstone is built and published (`github.com/raf0411/sysprobe`, 16 tests, README, case study). In the clean-clone demo, steps 1–2 succeeded. Step 3 (explain a design choice) was "idk". Phase 12 remains open; completion is unchanged at 6/12.
+- **Stages:**
+  - Clone, test run and unpiped status check on a clean setup: INDEPENDENT.
+  - Running sysprobe with arguments: INDEPENDENT. Health judgement picked the correct lines but stated no interpretation (GUIDED).
+  - `PIPESTATUS` index order: correct prediction. Naming the failing stage from an error message: not achieved.
+  - Consequence reasoning (wrong exit 0 → cron believes success → failure unnoticed): not retained ("idk" at the end).
+  - Writing test cases from a spec: GUIDED (many syntax and redirection errors). Mutation testing is followed correctly when the steps are given.
+  - **New misconception:** typing file content into the terminal changes the script. Distinguish terminal from file.
+  - `cp` overwrite safety: failed in practice (lost a fix by repeating out-of-order copies).
+- **Preferences (stated):**
+  - Chat, not lab worksheets, for small code.
+  - One step at a time, with a visible plan.
+  - No extra features or scope.
+  - Explain directly rather than re-asking.
+  - Doesn't need multiple services per run.
+- **Next:** the spaced step-3 question (why exit 4), then close Phase 12 if answered independently. Detail: `sessions/2026-12-01.md`.
+
+## Previous checkpoint — 2026-11-30 second session (complete)
 
 - **Curriculum position:** Phase 12 capstone, README. The worksheet `labs/2026-11-30-readme.md` is submitted; review is partly done. Completion is unchanged at 6/12.
 - **Stages:**

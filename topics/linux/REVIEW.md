@@ -1,6 +1,34 @@
 # Review
 
-## Current checkpoint — 2026-11-30 second session (complete)
+## Current checkpoint — 2026-12-01 (session complete)
+
+- **Quizzes (quiz tool):** 0.
+- **Open-ended questions in chat:**
+  - F2 Q1 (failing stage): incorrect.
+  - Q2 (`PIPESTATUS[0]`): correct.
+  - `tee` prediction `0 1`: correct.
+  - Cron (a): half right. Cron (c): incorrect.
+  - Route awk "No": correct (reason not given).
+  - Demo health check: partial.
+  - Demo step 3: "idk".
+- **Why a failed save must not exit 0** (closes Phase 12)
+  - Stage: taught several times; not retained.
+  - Next: open the next session with it, no cue: "Why does sysprobe exit 4 when the report can't be saved?" Expect: cron reads only the status; a 0 means no alert; reports go missing unnoticed.
+- **Terminal vs file**
+  - Stage: misconception (typed `gateway_line=…` and a test line into the shell).
+  - Next: a short scenario: "you set a variable in your shell; does the script see it? why?"
+- **Backup before overwrite** (`cp -i`, check the copy with `grep` before overwriting)
+  - Stage: failed in practice.
+  - Next: a new scenario that swaps two versions of a file safely.
+- **Health interpretation**
+  - Stage: picks the right lines, states no meaning.
+  - Next: interpret one value (e.g. load vs cores, available RAM) with "so…".
+- **Writing a test case from a spec**
+  - Stage: GUIDED.
+  - Next: a small new case (e.g. Gateway is exactly one line), written in chat.
+- **Done/observe:** clean clone + unpiped `$?` check (independent).
+
+## Previous checkpoint — 2026-11-30 second session (complete)
 
 - **Quizzes (quiz tool):** 0. Open-ended warm-up in chat: 1, partially correct (the belief was named; downstream effects missing).
 - **Worksheet predictions:**

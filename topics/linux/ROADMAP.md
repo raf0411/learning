@@ -14,7 +14,7 @@ Status key: `[ ]` upcoming, `[>]` current, `[x]` milestone demonstrated.
 ## Your path at a glance
 
 > **You are here → 12 · Portfolio capstone**  
-> Next: continue `sysprobe` on the VM (`~/Documents/sysprobe`), 14/14 tests passing. All report sections and the timestamped report file are built. README and case study next → homelab run. Open milestones 6, 8, 9, 10 and 11 close when the matching capstone part is performed independently.
+> Next: published at `github.com/raf0411/sysprobe` (16 tests, README, case study). Clean-clone demo steps 1–2 done; Phase 12 closes when the design-choice explanation (why exit 4) is given independently after spacing. Open milestones 6, 8, 9, 10 and 11 close when the matching capstone part is performed independently.
 
 ```mermaid
 %%{init: {"theme": "base", "fontFamily": "Helvetica, Arial, sans-serif", "flowchart": {"curve": "linear", "nodeSpacing": 16, "rankSpacing": 10, "padding": 8, "htmlLabels": true, "wrappingWidth": 420}, "themeVariables": {"fontSize": "13px", "lineColor": "#d4d4d8", "titleColor": "#a1a1aa"}}}%%
@@ -427,6 +427,22 @@ The README worksheet (`labs/2026-11-30-readme.md`) is submitted, and review is i
 - an unwritable report folder still exits 0.
 
 These feed the README limitations section and the case study. Next: finish the review, then assemble `README.md`. Completion is unchanged at 6/12.
+
+### Direction change — 2026-12-01
+
+The learner moves to the Networking topic (`topics/networking`). Linux is sufficient as a working foundation. The open Linux milestones close through independent work inside networking labs:
+
+- package install/verify → Phase 8;
+- service, journal and network diagnosis → Phase 10;
+- small scripts → Phase 11;
+- report building from text data → Phase 6;
+- process inspection → Phase 9.
+
+The first networking session opens with the Linux Phase 12 question (why exit 4). No separate Linux sessions are required.
+
+### Capstone published — 2026-12-01
+
+Fixed tests-from-any-folder, status 4 on a failed report save, and a real-host gateway bug (two default routes on the homelab). Added cases 15–16 (mutation-proven), README and case study. Published to GitHub. A clean clone on the VM passes 16/16. The demo explanation step was "idk", so Phase 12 stays open. Completion is unchanged at 6/12.
 
 ## Current scope boundary
 
