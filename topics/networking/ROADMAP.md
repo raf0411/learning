@@ -1,11 +1,9 @@
 # ROADMAP — Networking & Protocols
 
-<!-- learning-progress:start -->
 ```text
 Phase completion  [░░░░░░░░░░░░░░░░░░░░]   0%
 0/12 phases complete · 12 remaining (1 in progress, 11 upcoming)
 ```
-<!-- learning-progress:end -->
 
 Legend: `[x]` complete · `[>]` in progress · `[ ]` upcoming.
 A phase is complete only when its mini-project is done by me and checked.
